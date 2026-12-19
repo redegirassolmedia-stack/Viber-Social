@@ -1,0 +1,1255 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "usr_sofia",
+      "username": "sofia.mendes",
+      "displayName": "Sofia Mendes",
+      "email": "sofia.mendes@vibersocial.example",
+      "phone": "+351 910 000 101",
+      "passwordHash": "scrypt$16384$8642db0a6093dc3e413e5c6b8e339170$05d8f04d7fcca682c626ecbc065b3a169761a28f991a810b9323e8c383c031afc33091a0ea0c7bee1c740725097e805e6d860ef135650b3269a2a5a15771924a",
+      "role": "user",
+      "avatarUrl": "/src/assets/images/avatar_sofia_1797706553457.jpg",
+      "coverUrl": "/src/assets/images/post_lisbon_architecture_1797706553323.jpg",
+      "avatarColor": "#0F766E",
+      "bio": "Designer de produto em Lisboa. Interessada em interfaces calmas, privacidade digital e arquitetura urbana.",
+      "location": "Lisboa, Portugal",
+      "website": "https://sofiamendes.example",
+      "customStatus": "A rever o novo protótipo de acessibilidade",
+      "isVerified": true,
+      "isSuspended": false,
+      "isDeactivated": false,
+      "mfaEnabled": false,
+      "followers": [
+        "usr_tiago",
+        "usr_ines",
+        "usr_rui",
+        "usr_marta"
+      ],
+      "following": [
+        "usr_tiago",
+        "usr_ines",
+        "usr_rui",
+        "usr_marta",
+        "usr_diogo"
+      ],
+      "connections": [
+        "usr_tiago",
+        "usr_ines",
+        "usr_rui"
+      ],
+      "connectionRequestsIn": [
+        "usr_diogo"
+      ],
+      "connectionRequestsOut": [],
+      "blockedUsers": [],
+      "mutedUsers": [],
+      "savedPostIds": [
+        "pst_2"
+      ],
+      "privacy": {
+        "profileVisibility": "public",
+        "readReceipts": true,
+        "showOnlineStatus": true,
+        "allowMessagesFrom": "followers",
+        "defaultPostAudience": "followers",
+        "allowCameraConsent": false,
+        "allowMicConsent": false,
+        "allowLocationConsent": false,
+        "allowContactsConsent": false,
+        "gdprMarketingConsent": false,
+        "gdprAnalyticsConsent": false,
+        "dataRetentionDays": 365,
+        "wordFilters": []
+      },
+      "notifications": {
+        "categories": {
+          "message": true,
+          "connection_request": true,
+          "follower": true,
+          "reaction": true,
+          "comment": true,
+          "mention": true,
+          "share": true,
+          "group_invite": true,
+          "security": true,
+          "account": true
+        },
+        "quietHoursEnabled": false,
+        "quietHoursStart": "22:30",
+        "quietHoursEnd": "07:30",
+        "browserPush": false,
+        "hideMessagePreview": true
+      },
+      "feedPrefs": {
+        "mode": "recommended",
+        "followedHashtags": [
+          "arquitetura",
+          "privacidade",
+          "design",
+          "fotografia"
+        ],
+        "hiddenPostIds": [],
+        "notInterestedAuthors": [],
+        "notInterestedHashtags": []
+      },
+      "createdAt": "2026-09-10T19:49:18.663Z",
+      "lastActiveAt": "2026-12-19T19:57:48.197Z"
+    },
+    {
+      "id": "usr_tiago",
+      "username": "tiago.ferreira",
+      "displayName": "Tiago Ferreira",
+      "email": "tiago.ferreira@vibersocial.example",
+      "passwordHash": "scrypt$16384$8642db0a6093dc3e413e5c6b8e339170$05d8f04d7fcca682c626ecbc065b3a169761a28f991a810b9323e8c383c031afc33091a0ea0c7bee1c740725097e805e6d860ef135650b3269a2a5a15771924a",
+      "role": "moderator",
+      "avatarUrl": "/src/assets/images/avatar_tiago_1797706553474.jpg",
+      "coverUrl": "/src/assets/images/hero_community_gathering_1797706552318.jpg",
+      "avatarColor": "#155E75",
+      "bio": "Arquiteto e urbanista no Porto. Partilho projetos de espaço público, mobilidade suave e fotografia de fachada.",
+      "location": "Porto, Portugal",
+      "website": "https://tiagoferreira.example",
+      "customStatus": "No terreno em Matosinhos",
+      "isVerified": true,
+      "isSuspended": false,
+      "isDeactivated": false,
+      "mfaEnabled": false,
+      "followers": [
+        "usr_sofia",
+        "usr_ines",
+        "usr_marta",
+        "usr_diogo"
+      ],
+      "following": [
+        "usr_sofia",
+        "usr_ines"
+      ],
+      "connections": [
+        "usr_sofia",
+        "usr_ines"
+      ],
+      "connectionRequestsIn": [],
+      "connectionRequestsOut": [],
+      "blockedUsers": [],
+      "mutedUsers": [],
+      "savedPostIds": [],
+      "privacy": {
+        "profileVisibility": "public",
+        "readReceipts": true,
+        "showOnlineStatus": true,
+        "allowMessagesFrom": "followers",
+        "defaultPostAudience": "followers",
+        "allowCameraConsent": false,
+        "allowMicConsent": false,
+        "allowLocationConsent": false,
+        "allowContactsConsent": false,
+        "gdprMarketingConsent": false,
+        "gdprAnalyticsConsent": false,
+        "dataRetentionDays": 365,
+        "wordFilters": []
+      },
+      "notifications": {
+        "categories": {
+          "message": true,
+          "connection_request": true,
+          "follower": true,
+          "reaction": true,
+          "comment": true,
+          "mention": true,
+          "share": true,
+          "group_invite": true,
+          "security": true,
+          "account": true
+        },
+        "quietHoursEnabled": false,
+        "quietHoursStart": "22:30",
+        "quietHoursEnd": "07:30",
+        "browserPush": false,
+        "hideMessagePreview": true
+      },
+      "feedPrefs": {
+        "mode": "chronological",
+        "followedHashtags": [
+          "arquitetura",
+          "lisboa"
+        ],
+        "hiddenPostIds": [],
+        "notInterestedAuthors": [],
+        "notInterestedHashtags": []
+      },
+      "createdAt": "2026-09-19T03:49:18.663Z",
+      "lastActiveAt": "2026-12-19T19:25:18.663Z"
+    },
+    {
+      "id": "usr_ines",
+      "username": "ines.carvalho",
+      "displayName": "Inês Carvalho",
+      "email": "ines.carvalho@vibersocial.example",
+      "passwordHash": "scrypt$16384$8642db0a6093dc3e413e5c6b8e339170$05d8f04d7fcca682c626ecbc065b3a169761a28f991a810b9323e8c383c031afc33091a0ea0c7bee1c740725097e805e6d860ef135650b3269a2a5a15771924a",
+      "role": "user",
+      "avatarUrl": "/src/assets/images/avatar_ines_1797706555277.jpg",
+      "coverUrl": "/src/assets/images/post_coastal_trail_1797706553478.jpg",
+      "avatarColor": "#334155",
+      "bio": "Fotógrafa documental entre Coimbra e a Costa Vicentina. Luz natural, território e comunidades locais.",
+      "location": "Coimbra, Portugal",
+      "website": "https://inescarvalho.example",
+      "customStatus": "Nova série do Atlântico quase concluída",
+      "isVerified": true,
+      "isSuspended": false,
+      "isDeactivated": false,
+      "mfaEnabled": false,
+      "followers": [
+        "usr_sofia",
+        "usr_tiago",
+        "usr_marta",
+        "usr_rui"
+      ],
+      "following": [
+        "usr_sofia",
+        "usr_tiago",
+        "usr_marta"
+      ],
+      "connections": [
+        "usr_sofia",
+        "usr_tiago"
+      ],
+      "connectionRequestsIn": [],
+      "connectionRequestsOut": [],
+      "blockedUsers": [],
+      "mutedUsers": [],
+      "savedPostIds": [],
+      "privacy": {
+        "profileVisibility": "public",
+        "readReceipts": true,
+        "showOnlineStatus": true,
+        "allowMessagesFrom": "followers",
+        "defaultPostAudience": "followers",
+        "allowCameraConsent": false,
+        "allowMicConsent": false,
+        "allowLocationConsent": false,
+        "allowContactsConsent": false,
+        "gdprMarketingConsent": false,
+        "gdprAnalyticsConsent": false,
+        "dataRetentionDays": 365,
+        "wordFilters": []
+      },
+      "notifications": {
+        "categories": {
+          "message": true,
+          "connection_request": true,
+          "follower": true,
+          "reaction": true,
+          "comment": true,
+          "mention": true,
+          "share": true,
+          "group_invite": true,
+          "security": true,
+          "account": true
+        },
+        "quietHoursEnabled": false,
+        "quietHoursStart": "22:30",
+        "quietHoursEnd": "07:30",
+        "browserPush": false,
+        "hideMessagePreview": true
+      },
+      "feedPrefs": {
+        "mode": "recommended",
+        "followedHashtags": [
+          "fotografia",
+          "atlantico",
+          "natureza"
+        ],
+        "hiddenPostIds": [],
+        "notInterestedAuthors": [],
+        "notInterestedHashtags": []
+      },
+      "createdAt": "2026-09-23T07:49:18.663Z",
+      "lastActiveAt": "2026-12-19T18:37:18.663Z"
+    },
+    {
+      "id": "usr_rui",
+      "username": "rui.almeida",
+      "displayName": "Rui Almeida",
+      "email": "rui.almeida@vibersocial.example",
+      "passwordHash": "scrypt$16384$8642db0a6093dc3e413e5c6b8e339170$05d8f04d7fcca682c626ecbc065b3a169761a28f991a810b9323e8c383c031afc33091a0ea0c7bee1c740725097e805e6d860ef135650b3269a2a5a15771924a",
+      "role": "user",
+      "avatarUrl": "",
+      "avatarColor": "#0E7490",
+      "bio": "Engenheiro de software focado em segurança aplicacional, normas europeias RGPD e código aberto.",
+      "location": "Braga, Portugal",
+      "website": "https://ruialmeida.example",
+      "customStatus": "A testar WebSockets em rede móvel lenta",
+      "isVerified": false,
+      "isSuspended": false,
+      "isDeactivated": false,
+      "mfaEnabled": false,
+      "followers": [
+        "usr_sofia",
+        "usr_diogo"
+      ],
+      "following": [
+        "usr_sofia",
+        "usr_ines"
+      ],
+      "connections": [
+        "usr_sofia"
+      ],
+      "connectionRequestsIn": [],
+      "connectionRequestsOut": [],
+      "blockedUsers": [],
+      "mutedUsers": [],
+      "savedPostIds": [],
+      "privacy": {
+        "profileVisibility": "public",
+        "readReceipts": true,
+        "showOnlineStatus": false,
+        "allowMessagesFrom": "followers",
+        "defaultPostAudience": "followers",
+        "allowCameraConsent": false,
+        "allowMicConsent": false,
+        "allowLocationConsent": false,
+        "allowContactsConsent": false,
+        "gdprMarketingConsent": false,
+        "gdprAnalyticsConsent": false,
+        "dataRetentionDays": 365,
+        "wordFilters": []
+      },
+      "notifications": {
+        "categories": {
+          "message": true,
+          "connection_request": true,
+          "follower": true,
+          "reaction": true,
+          "comment": true,
+          "mention": true,
+          "share": true,
+          "group_invite": true,
+          "security": true,
+          "account": true
+        },
+        "quietHoursEnabled": false,
+        "quietHoursStart": "22:30",
+        "quietHoursEnd": "07:30",
+        "browserPush": false,
+        "hideMessagePreview": true
+      },
+      "feedPrefs": {
+        "mode": "chronological",
+        "followedHashtags": [
+          "privacidade",
+          "rgpd",
+          "tecnologia"
+        ],
+        "hiddenPostIds": [],
+        "notInterestedAuthors": [],
+        "notInterestedHashtags": []
+      },
+      "createdAt": "2026-10-01T15:49:18.663Z",
+      "lastActiveAt": "2026-12-19T14:49:18.663Z"
+    },
+    {
+      "id": "usr_marta",
+      "username": "marta.sousa",
+      "displayName": "Marta Sousa",
+      "email": "marta.sousa@vibersocial.example",
+      "passwordHash": "scrypt$16384$8642db0a6093dc3e413e5c6b8e339170$05d8f04d7fcca682c626ecbc065b3a169761a28f991a810b9323e8c383c031afc33091a0ea0c7bee1c740725097e805e6d860ef135650b3269a2a5a15771924a",
+      "role": "user",
+      "avatarUrl": "",
+      "avatarColor": "#115E59",
+      "bio": "Bióloga marinha em Faro. Conservação costeira, ciência cidadã e educação ambiental.",
+      "location": "Faro, Portugal",
+      "website": "",
+      "customStatus": "Trabalho de campo na Ria Formosa",
+      "isVerified": false,
+      "isSuspended": false,
+      "isDeactivated": false,
+      "mfaEnabled": false,
+      "followers": [
+        "usr_sofia",
+        "usr_ines"
+      ],
+      "following": [
+        "usr_sofia",
+        "usr_tiago",
+        "usr_ines"
+      ],
+      "connections": [],
+      "connectionRequestsIn": [],
+      "connectionRequestsOut": [],
+      "blockedUsers": [],
+      "mutedUsers": [],
+      "savedPostIds": [],
+      "privacy": {
+        "profileVisibility": "public",
+        "readReceipts": true,
+        "showOnlineStatus": false,
+        "allowMessagesFrom": "followers",
+        "defaultPostAudience": "followers",
+        "allowCameraConsent": false,
+        "allowMicConsent": false,
+        "allowLocationConsent": false,
+        "allowContactsConsent": false,
+        "gdprMarketingConsent": false,
+        "gdprAnalyticsConsent": false,
+        "dataRetentionDays": 365,
+        "wordFilters": []
+      },
+      "notifications": {
+        "categories": {
+          "message": true,
+          "connection_request": true,
+          "follower": true,
+          "reaction": true,
+          "comment": true,
+          "mention": true,
+          "share": true,
+          "group_invite": true,
+          "security": true,
+          "account": true
+        },
+        "quietHoursEnabled": false,
+        "quietHoursStart": "22:30",
+        "quietHoursEnd": "07:30",
+        "browserPush": false,
+        "hideMessagePreview": true
+      },
+      "feedPrefs": {
+        "mode": "recommended",
+        "followedHashtags": [
+          "natureza",
+          "atlantico"
+        ],
+        "hiddenPostIds": [],
+        "notInterestedAuthors": [],
+        "notInterestedHashtags": []
+      },
+      "createdAt": "2026-10-09T23:49:18.663Z",
+      "lastActiveAt": "2026-12-19T10:49:18.663Z"
+    },
+    {
+      "id": "usr_diogo",
+      "username": "diogo.costa",
+      "displayName": "Diogo Costa",
+      "email": "diogo.costa@vibersocial.example",
+      "passwordHash": "scrypt$16384$8642db0a6093dc3e413e5c6b8e339170$05d8f04d7fcca682c626ecbc065b3a169761a28f991a810b9323e8c383c031afc33091a0ea0c7bee1c740725097e805e6d860ef135650b3269a2a5a15771924a",
+      "role": "user",
+      "avatarUrl": "",
+      "avatarColor": "#475569",
+      "bio": "Jornalista independente em Aveiro. Escrevo sobre tecnologia cívica, direito digital e cidades médias.",
+      "location": "Aveiro, Portugal",
+      "website": "https://diogocosta.example",
+      "customStatus": "A preparar reportagem sobre redes sociais abertas",
+      "isVerified": false,
+      "isSuspended": false,
+      "isDeactivated": false,
+      "mfaEnabled": false,
+      "followers": [
+        "usr_sofia"
+      ],
+      "following": [
+        "usr_tiago",
+        "usr_rui"
+      ],
+      "connections": [],
+      "connectionRequestsIn": [],
+      "connectionRequestsOut": [
+        "usr_sofia"
+      ],
+      "blockedUsers": [],
+      "mutedUsers": [],
+      "savedPostIds": [],
+      "privacy": {
+        "profileVisibility": "public",
+        "readReceipts": true,
+        "showOnlineStatus": false,
+        "allowMessagesFrom": "followers",
+        "defaultPostAudience": "followers",
+        "allowCameraConsent": false,
+        "allowMicConsent": false,
+        "allowLocationConsent": false,
+        "allowContactsConsent": false,
+        "gdprMarketingConsent": false,
+        "gdprAnalyticsConsent": false,
+        "dataRetentionDays": 365,
+        "wordFilters": []
+      },
+      "notifications": {
+        "categories": {
+          "message": true,
+          "connection_request": true,
+          "follower": true,
+          "reaction": true,
+          "comment": true,
+          "mention": true,
+          "share": true,
+          "group_invite": true,
+          "security": true,
+          "account": true
+        },
+        "quietHoursEnabled": false,
+        "quietHoursStart": "22:30",
+        "quietHoursEnd": "07:30",
+        "browserPush": false,
+        "hideMessagePreview": true
+      },
+      "feedPrefs": {
+        "mode": "chronological",
+        "followedHashtags": [
+          "privacidade",
+          "design"
+        ],
+        "hiddenPostIds": [],
+        "notInterestedAuthors": [],
+        "notInterestedHashtags": []
+      },
+      "createdAt": "2026-10-18T07:49:18.663Z",
+      "lastActiveAt": "2026-12-19T05:49:18.663Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses_4a229e6f60c8bde6",
+      "userId": "usr_sofia",
+      "tokenHash": "f45ccf7a9e658fa809faf48dbe52002c4780f6b0e9bfde8620110a294f268d74",
+      "deviceLabel": "Chrome em Windows",
+      "browser": "Chrome",
+      "ipMasked": "169.254.169.x",
+      "createdAt": "2026-12-19T19:57:12.500Z",
+      "lastSeenAt": "2026-12-19T19:57:48.197Z",
+      "mfaVerified": false,
+      "isNewDevice": false
+    }
+  ],
+  "verifications": [],
+  "posts": [
+    {
+      "id": "pst_1",
+      "authorId": "usr_tiago",
+      "content": "Passeio de fim de tarde na frente ribeirinha em Lisboa. A forma como a pedra clara reflete a luz antes do pôr do sol mostra bem porque vale a pena desenhar zonas de estadia generosas junto à água, sem carros a cortar a relação visual. #arquitetura #lisboa #urbanismo",
+      "media": [
+        {
+          "id": "att_p1",
+          "url": "/src/assets/images/post_lisbon_architecture_1797706553323.jpg",
+          "type": "image",
+          "name": "frente-ribeirinha-lisboa.jpg",
+          "mimeType": "image/jpeg",
+          "sizeBytes": 342000,
+          "caption": "Terraço ribeirinho em pedra clara com reflexo da ponte ao fundo ao entardecer."
+        }
+      ],
+      "hashtags": [
+        "arquitetura",
+        "lisboa",
+        "urbanismo"
+      ],
+      "mentions": [],
+      "location": "Lisboa, Portugal",
+      "audience": "public",
+      "communityId": "com_arq",
+      "commentsRestricted": false,
+      "reactions": {
+        "gosto": [
+          "usr_sofia",
+          "usr_ines",
+          "usr_marta",
+          "usr_diogo"
+        ],
+        "apoio": [
+          "usr_rui"
+        ],
+        "ideia": [
+          "usr_sofia"
+        ]
+      },
+      "sharesCount": 4,
+      "isRemoved": false,
+      "createdAt": "2026-12-19T16:49:18.663Z",
+      "updatedAt": "2026-12-19T16:49:18.663Z"
+    },
+    {
+      "id": "pst_2",
+      "authorId": "usr_ines",
+      "content": "Registo da caminhada matinal pelos passadiços da falésia atlântica. Quando reduzimos o ritmo e tiramos os avisos automáticos do telemóvel, reparamos melhor nos detalhes da vegetação costeira e no nevoeiro que sobe devagar sobre as rochas. #fotografia #atlantico #natureza",
+      "media": [
+        {
+          "id": "att_p2",
+          "url": "/src/assets/images/post_coastal_trail_1797706553478.jpg",
+          "type": "image",
+          "name": "passadico-atlantico.jpg",
+          "mimeType": "image/jpeg",
+          "sizeBytes": 298000,
+          "caption": "Passadiço de madeira sobre falésias costeiras atlânticas com flora silvestre e mar azul-petróleo."
+        }
+      ],
+      "hashtags": [
+        "fotografia",
+        "atlantico",
+        "natureza"
+      ],
+      "mentions": [],
+      "location": "Costa Vicentina, Portugal",
+      "audience": "public",
+      "communityId": "com_foto",
+      "commentsRestricted": false,
+      "reactions": {
+        "gosto": [
+          "usr_sofia",
+          "usr_tiago",
+          "usr_marta"
+        ],
+        "apoio": [
+          "usr_marta",
+          "usr_sofia"
+        ]
+      },
+      "sharesCount": 6,
+      "isRemoved": false,
+      "createdAt": "2026-12-19T11:49:18.663Z",
+      "updatedAt": "2026-12-19T11:49:18.663Z"
+    },
+    {
+      "id": "pst_3",
+      "authorId": "usr_rui",
+      "content": "Porque é que uma rede social deve vir com privacidade por defeito? Quando o utilizador começa com pré-visualização de mensagens oculta, controlo claro de recibos de leitura e um feed cronológico transparente, a confiança constrói-se desde o primeiro dia. Deixo um resumo dos princípios que debatemos com @sofia.mendes no círculo desta semana. #privacidade #rgpd #design",
+      "media": [],
+      "linkUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "linkTitle": "Regulamento Geral sobre a Proteção de Dados (RGPD) — União Europeia",
+      "hashtags": [
+        "privacidade",
+        "rgpd",
+        "design"
+      ],
+      "mentions": [
+        "sofia.mendes"
+      ],
+      "location": "Braga, Portugal",
+      "audience": "public",
+      "communityId": "com_priv",
+      "commentsRestricted": false,
+      "reactions": {
+        "gosto": [
+          "usr_sofia",
+          "usr_diogo",
+          "usr_tiago"
+        ],
+        "ideia": [
+          "usr_sofia",
+          "usr_ines"
+        ]
+      },
+      "sharesCount": 9,
+      "isRemoved": false,
+      "createdAt": "2026-12-19T03:49:18.663Z",
+      "updatedAt": "2026-12-19T03:49:18.664Z"
+    },
+    {
+      "id": "pst_4",
+      "authorId": "usr_sofia",
+      "content": "Encontro informal esta manhã num pátio comunitário para testar o contraste em modo claro e escuro no telemóvel sob luz solar direta. Tipografia limpa, alvos de toque de 44px e zero ruído visual fazem toda a diferença numa utilização prolongada. #design #acessibilidade #ux",
+      "media": [
+        {
+          "id": "att_p4",
+          "url": "/src/assets/images/hero_community_gathering_1797706552318.jpg",
+          "type": "image",
+          "name": "encontro-patio-design.jpg",
+          "mimeType": "image/jpeg",
+          "sizeBytes": 380000,
+          "caption": "Grupo de pessoas a conversar em mesas de madeira sob arcos de pedra num café de pátio."
+        }
+      ],
+      "hashtags": [
+        "design",
+        "acessibilidade",
+        "ux"
+      ],
+      "mentions": [],
+      "location": "Lisboa, Portugal",
+      "audience": "public",
+      "commentsRestricted": false,
+      "reactions": {
+        "gosto": [
+          "usr_tiago",
+          "usr_ines",
+          "usr_rui",
+          "usr_marta"
+        ],
+        "apoio": [
+          "usr_diogo"
+        ]
+      },
+      "sharesCount": 5,
+      "isRemoved": false,
+      "createdAt": "2026-12-18T17:49:18.664Z",
+      "updatedAt": "2026-12-18T17:49:18.664Z"
+    },
+    {
+      "id": "pst_5",
+      "authorId": "usr_marta",
+      "content": "Dica rápida para quem visita áreas protegidas neste inverno: mantenham-se sempre nos passadiços sinalizados e recolham qualquer resíduo plástico. Pequenos gestos repetidos preservam a nidificação de várias espécies costeiras. #natureza #atlantico",
+      "media": [],
+      "hashtags": [
+        "natureza",
+        "atlantico"
+      ],
+      "mentions": [],
+      "location": "Faro, Portugal",
+      "audience": "followers",
+      "commentsRestricted": false,
+      "reactions": {
+        "gosto": [
+          "usr_sofia",
+          "usr_ines"
+        ],
+        "apoio": [
+          "usr_tiago",
+          "usr_ines"
+        ]
+      },
+      "sharesCount": 3,
+      "isRemoved": false,
+      "createdAt": "2026-12-18T03:49:18.664Z",
+      "updatedAt": "2026-12-18T03:49:18.664Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt_1",
+      "postId": "pst_1",
+      "authorId": "usr_sofia",
+      "depth": 0,
+      "content": "O ritmo das varandas e a ausência de barreiras visuais resultam mesmo bem. Conseguiste confirmar se a iluminação noturna também evita encadeamento?",
+      "reactions": {
+        "gosto": [
+          "usr_tiago"
+        ]
+      },
+      "isRemoved": false,
+      "createdAt": "2026-12-19T17:25:18.664Z",
+      "updatedAt": "2026-12-19T17:25:18.664Z"
+    },
+    {
+      "id": "cmt_2",
+      "postId": "pst_1",
+      "authorId": "usr_tiago",
+      "parentId": "cmt_1",
+      "depth": 1,
+      "content": "Sim! Usaram luminárias baixas embutidas no lancil com temperatura quente de 2700K. Fica muito confortável para quem caminha ao fim do dia.",
+      "reactions": {
+        "gosto": [
+          "usr_sofia",
+          "usr_ines"
+        ]
+      },
+      "isRemoved": false,
+      "createdAt": "2026-12-19T17:55:18.664Z",
+      "updatedAt": "2026-12-19T17:55:18.664Z"
+    },
+    {
+      "id": "cmt_3",
+      "postId": "pst_1",
+      "authorId": "usr_ines",
+      "depth": 0,
+      "content": "Excelente enquadramento com a ponte ao fundo. Tenho de ir lá numa manhã de nevoeiro!",
+      "reactions": {
+        "gosto": [
+          "usr_tiago"
+        ]
+      },
+      "isRemoved": false,
+      "createdAt": "2026-12-19T18:37:18.664Z",
+      "updatedAt": "2026-12-19T18:37:18.664Z"
+    },
+    {
+      "id": "cmt_4",
+      "postId": "pst_2",
+      "authorId": "usr_marta",
+      "depth": 0,
+      "content": "Obrigada por incluíres a descrição da imagem. Aquela flora junto ao corrimão é típica da falésia protegida.",
+      "reactions": {
+        "gosto": [
+          "usr_ines",
+          "usr_sofia"
+        ]
+      },
+      "isRemoved": false,
+      "createdAt": "2026-12-19T13:19:18.664Z",
+      "updatedAt": "2026-12-19T13:19:18.664Z"
+    },
+    {
+      "id": "cmt_5",
+      "postId": "pst_3",
+      "authorId": "usr_diogo",
+      "depth": 0,
+      "content": "Muito pertinente a explicação transparente de porque cada publicação aparece no feed. Faz falta na maioria das plataformas atuais.",
+      "reactions": {
+        "gosto": [
+          "usr_rui",
+          "usr_sofia"
+        ]
+      },
+      "isRemoved": false,
+      "createdAt": "2026-12-19T07:49:18.664Z",
+      "updatedAt": "2026-12-19T07:49:18.664Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv_sofia_tiago",
+      "type": "direct",
+      "name": "Tiago Ferreira",
+      "description": "Conversa individual",
+      "participantIds": [
+        "usr_sofia",
+        "usr_tiago"
+      ],
+      "adminIds": [
+        "usr_sofia",
+        "usr_tiago"
+      ],
+      "moderatorIds": [],
+      "pendingMemberIds": [],
+      "requireApproval": false,
+      "onlyAdminsCanPost": false,
+      "inviteCode": "dm-st",
+      "pinnedMessageIds": [
+        "msg_2"
+      ],
+      "mutedBy": [],
+      "archivedBy": [],
+      "readBy": {
+        "usr_sofia": "2026-12-19T19:57:48.197Z",
+        "usr_tiago": "2026-12-19T19:25:18.664Z"
+      },
+      "changeLog": [],
+      "lastMessageAt": "2026-12-19T19:28:18.664Z",
+      "createdAt": "2026-11-29T19:49:18.664Z"
+    },
+    {
+      "id": "conv_sofia_ines",
+      "type": "direct",
+      "name": "Inês Carvalho",
+      "description": "Conversa individual",
+      "participantIds": [
+        "usr_sofia",
+        "usr_ines"
+      ],
+      "adminIds": [
+        "usr_sofia",
+        "usr_ines"
+      ],
+      "moderatorIds": [],
+      "pendingMemberIds": [],
+      "requireApproval": false,
+      "onlyAdminsCanPost": false,
+      "inviteCode": "dm-si",
+      "pinnedMessageIds": [],
+      "mutedBy": [],
+      "archivedBy": [],
+      "readBy": {
+        "usr_sofia": "2026-12-19T15:49:18.664Z",
+        "usr_ines": "2026-12-19T17:37:18.664Z"
+      },
+      "changeLog": [],
+      "lastMessageAt": "2026-12-19T17:43:18.664Z",
+      "createdAt": "2026-12-04T19:49:18.664Z"
+    },
+    {
+      "id": "conv_grupo_design",
+      "type": "group",
+      "name": "Design & Arquitetura PT",
+      "description": "Grupo da comunidade para partilha de referências, revisões de acessibilidade e encontros mensais.",
+      "avatarUrl": "/src/assets/images/post_lisbon_architecture_1797706553323.jpg",
+      "participantIds": [
+        "usr_sofia",
+        "usr_tiago",
+        "usr_ines",
+        "usr_rui"
+      ],
+      "adminIds": [
+        "usr_sofia",
+        "usr_tiago"
+      ],
+      "moderatorIds": [
+        "usr_ines"
+      ],
+      "pendingMemberIds": [
+        "usr_marta"
+      ],
+      "requireApproval": true,
+      "onlyAdminsCanPost": false,
+      "inviteCode": "design-arq-2026",
+      "pinnedMessageIds": [
+        "msg_g1"
+      ],
+      "mutedBy": [],
+      "archivedBy": [],
+      "readBy": {
+        "usr_sofia": "2026-12-19T18:37:18.664Z",
+        "usr_tiago": "2026-12-19T18:55:18.664Z"
+      },
+      "changeLog": [
+        {
+          "id": "gcl_1",
+          "actorId": "usr_tiago",
+          "action": "Grupo criado e associado à comunidade Arquitetura Contemporânea PT.",
+          "createdAt": "2026-12-07T07:49:18.664Z"
+        },
+        {
+          "id": "gcl_2",
+          "actorId": "usr_sofia",
+          "action": "Aprovação de novos membros ativada.",
+          "createdAt": "2026-12-14T19:49:18.664Z"
+        }
+      ],
+      "lastMessageAt": "2026-12-19T19:01:18.664Z",
+      "createdAt": "2026-12-07T07:49:18.664Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "conversationId": "conv_sofia_tiago",
+      "senderId": "usr_tiago",
+      "content": "Olá Sofia! Consegues rever as notas sobre a largura dos passeios antes do encontro de quinta?",
+      "media": [],
+      "reactions": {
+        "gosto": [
+          "usr_sofia"
+        ]
+      },
+      "status": "read",
+      "isPinned": false,
+      "isEdited": false,
+      "isDeleted": false,
+      "createdAt": "2026-12-19T17:19:18.664Z",
+      "updatedAt": "2026-12-19T17:19:18.664Z"
+    },
+    {
+      "id": "msg_2",
+      "conversationId": "conv_sofia_tiago",
+      "senderId": "usr_sofia",
+      "content": "Claro! Já guardei o resumo no documento partilhado. Vamos dar prioridade às zonas com sombra e contraste tátil.",
+      "media": [],
+      "replyToId": "msg_1",
+      "reactions": {
+        "apoio": [
+          "usr_tiago"
+        ]
+      },
+      "status": "read",
+      "isPinned": true,
+      "isEdited": false,
+      "isDeleted": false,
+      "createdAt": "2026-12-19T18:01:18.664Z",
+      "updatedAt": "2026-12-19T18:01:18.664Z"
+    },
+    {
+      "id": "msg_3",
+      "conversationId": "conv_sofia_tiago",
+      "senderId": "usr_tiago",
+      "content": "Perfeito, envio-te também a fotografia da frente ribeirinha que publiquei há pouco.",
+      "media": [
+        {
+          "id": "att_m3",
+          "url": "/src/assets/images/post_lisbon_architecture_1797706553323.jpg",
+          "type": "image",
+          "name": "frente-ribeirinha-ref.jpg",
+          "mimeType": "image/jpeg",
+          "sizeBytes": 342000,
+          "caption": "Referência de iluminação baixa junto ao rio."
+        }
+      ],
+      "reactions": {},
+      "status": "read",
+      "isPinned": false,
+      "isEdited": false,
+      "isDeleted": false,
+      "createdAt": "2026-12-19T19:28:18.664Z",
+      "updatedAt": "2026-12-19T19:28:18.664Z"
+    },
+    {
+      "id": "msg_i1",
+      "conversationId": "conv_sofia_ines",
+      "senderId": "usr_ines",
+      "content": "Enviei-te a seleção inicial das fotografias da Costa Vicentina. Preferes formato 4:3 ou 16:9 para a capa da comunidade?",
+      "media": [],
+      "reactions": {},
+      "status": "delivered",
+      "isPinned": false,
+      "isEdited": false,
+      "isDeleted": false,
+      "createdAt": "2026-12-19T17:43:18.664Z",
+      "updatedAt": "2026-12-19T17:43:18.664Z"
+    },
+    {
+      "id": "msg_g1",
+      "conversationId": "conv_grupo_design",
+      "senderId": "usr_sofia",
+      "content": "Encontro mensal confirmado para sábado às 10:30 no pátio da biblioteca. Tragam cadernos ou referências para partilhar!",
+      "media": [],
+      "reactions": {
+        "gosto": [
+          "usr_tiago",
+          "usr_ines",
+          "usr_rui"
+        ]
+      },
+      "status": "read",
+      "isPinned": true,
+      "isEdited": false,
+      "isDeleted": false,
+      "createdAt": "2026-12-19T05:49:18.664Z",
+      "updatedAt": "2026-12-19T05:49:18.664Z"
+    },
+    {
+      "id": "msg_g2",
+      "conversationId": "conv_grupo_design",
+      "senderId": "usr_rui",
+      "content": "Ótimo! Levo também a lista de verificação de acessibilidade WCAG e contraste para ecrãs móveis.",
+      "media": [],
+      "reactions": {
+        "apoio": [
+          "usr_sofia"
+        ]
+      },
+      "status": "read",
+      "isPinned": false,
+      "isEdited": false,
+      "isDeleted": false,
+      "createdAt": "2026-12-19T19:01:18.664Z",
+      "updatedAt": "2026-12-19T19:01:18.664Z"
+    }
+  ],
+  "communities": [
+    {
+      "id": "com_arq",
+      "slug": "arquitetura-contemporanea-pt",
+      "name": "Arquitetura Contemporânea PT",
+      "description": "Espaço para partilhar obra construída, regeneração urbana e debates sobre espaço público em Portugal.",
+      "rules": [
+        "Indique sempre o autor do projeto ou a localização da fotografia.",
+        "Críticas técnicas são bem-vindas; ataques pessoais não são tolerados.",
+        "Evite autopromoção comercial repetitiva."
+      ],
+      "visibility": "public",
+      "requireApproval": false,
+      "avatarColor": "#0F766E",
+      "coverUrl": "/src/assets/images/post_lisbon_architecture_1797706553323.jpg",
+      "ownerId": "usr_tiago",
+      "adminIds": [
+        "usr_tiago"
+      ],
+      "moderatorIds": [
+        "usr_sofia"
+      ],
+      "memberIds": [
+        "usr_tiago",
+        "usr_sofia",
+        "usr_ines",
+        "usr_diogo"
+      ],
+      "pendingMemberIds": [],
+      "inviteCode": "arq-pt-2026",
+      "conversationId": "conv_grupo_design",
+      "modLog": [
+        {
+          "id": "cl_1",
+          "actorId": "usr_tiago",
+          "action": "Comunidade criada com regras iniciais de partilha responsável.",
+          "createdAt": "2026-11-19T19:49:18.663Z"
+        },
+        {
+          "id": "cl_2",
+          "actorId": "usr_tiago",
+          "action": "Sofia Mendes adicionada como moderadora.",
+          "createdAt": "2026-11-29T19:49:18.663Z"
+        }
+      ],
+      "createdAt": "2026-11-19T19:49:18.663Z"
+    },
+    {
+      "id": "com_foto",
+      "slug": "fotografia-do-atlantico",
+      "name": "Fotografia do Atlântico",
+      "description": "Registos documentais da costa portuguesa, trilhos, luz natural e histórias das comunidades costeiras.",
+      "rules": [
+        "Partilhe apenas fotografias originais ou com autorização expressa.",
+        "Inclua texto alternativo (legenda descritiva) para acessibilidade.",
+        "Respeite áreas protegidas e não publique coordenadas de ninhos."
+      ],
+      "visibility": "public",
+      "requireApproval": false,
+      "avatarColor": "#155E75",
+      "coverUrl": "/src/assets/images/post_coastal_trail_1797706553478.jpg",
+      "ownerId": "usr_ines",
+      "adminIds": [
+        "usr_ines"
+      ],
+      "moderatorIds": [
+        "usr_marta"
+      ],
+      "memberIds": [
+        "usr_ines",
+        "usr_sofia",
+        "usr_marta",
+        "usr_tiago"
+      ],
+      "pendingMemberIds": [],
+      "inviteCode": "atlantico-foto",
+      "modLog": [
+        {
+          "id": "cl_3",
+          "actorId": "usr_ines",
+          "action": "Diretriz de acessibilidade (legendas descritivas) publicada.",
+          "createdAt": "2026-12-04T19:49:18.663Z"
+        }
+      ],
+      "createdAt": "2026-11-24T19:49:18.663Z"
+    },
+    {
+      "id": "com_priv",
+      "slug": "circulo-privacidade-digital",
+      "name": "Círculo de Privacidade Digital",
+      "description": "Grupo privado dedicado à segurança aplicacional, boas práticas RGPD e design ético sem vigilância.",
+      "rules": [
+        "Acesso sujeito a aprovação pela moderação.",
+        "Não partilhe dados pessoais reais nem capturas de conversas privadas.",
+        "Respeite a confidencialidade dos debates internos."
+      ],
+      "visibility": "private",
+      "requireApproval": true,
+      "avatarColor": "#334155",
+      "coverUrl": "/src/assets/images/hero_community_gathering_1797706552318.jpg",
+      "ownerId": "usr_rui",
+      "adminIds": [
+        "usr_rui"
+      ],
+      "moderatorIds": [
+        "usr_sofia"
+      ],
+      "memberIds": [
+        "usr_rui",
+        "usr_sofia"
+      ],
+      "pendingMemberIds": [
+        "usr_diogo"
+      ],
+      "inviteCode": "privacidade-ue",
+      "modLog": [
+        {
+          "id": "cl_4",
+          "actorId": "usr_rui",
+          "action": "Aprovação manual de novos membros ativada por defeito.",
+          "createdAt": "2026-12-09T19:49:18.663Z"
+        }
+      ],
+      "createdAt": "2026-12-09T19:49:18.663Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_1",
+      "userId": "usr_sofia",
+      "category": "message",
+      "actorId": "usr_tiago",
+      "title": "Nova mensagem de Tiago Ferreira",
+      "body": "Conteúdo oculto por privacidade. Abra a conversa para ler.",
+      "targetType": "conversation",
+      "targetId": "conv_sofia_tiago",
+      "isRead": false,
+      "createdAt": "2026-12-19T19:28:18.664Z"
+    },
+    {
+      "id": "ntf_2",
+      "userId": "usr_sofia",
+      "category": "comment",
+      "actorId": "usr_tiago",
+      "title": "Tiago Ferreira respondeu ao seu comentário",
+      "body": "Na publicação \"Frente ribeirinha em Lisboa\".",
+      "targetType": "post",
+      "targetId": "pst_1",
+      "isRead": false,
+      "createdAt": "2026-12-19T17:55:18.664Z"
+    },
+    {
+      "id": "ntf_3",
+      "userId": "usr_sofia",
+      "category": "connection_request",
+      "actorId": "usr_diogo",
+      "title": "Novo pedido de ligação",
+      "body": "Diogo Costa enviou um pedido para estabelecer ligação.",
+      "targetType": "user",
+      "targetId": "usr_diogo",
+      "isRead": false,
+      "createdAt": "2026-12-19T14:49:18.664Z"
+    },
+    {
+      "id": "ntf_4",
+      "userId": "usr_sofia",
+      "category": "mention",
+      "actorId": "usr_rui",
+      "title": "Rui Almeida mencionou-a numa publicação",
+      "body": "Sobre privacidade por defeito e princípios RGPD.",
+      "targetType": "post",
+      "targetId": "pst_3",
+      "isRead": true,
+      "createdAt": "2026-12-19T03:49:18.664Z"
+    },
+    {
+      "id": "ntf_5",
+      "userId": "usr_sofia",
+      "category": "security",
+      "title": "Aviso de segurança da conta",
+      "body": "Rever periodicamente as sessões ativas ajuda a manter a sua conta protegida.",
+      "targetType": "security",
+      "isRead": true,
+      "createdAt": "2026-12-18T07:49:18.664Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_1",
+      "reporterId": "usr_ines",
+      "targetType": "comment",
+      "targetId": "cmt_5",
+      "targetSummary": "Comentário de @diogo.costa na publicação de @rui.almeida",
+      "category": "spam",
+      "description": "Exemplo de denúncia na fila de moderação para revisão manual pela equipa administrativa.",
+      "status": "pending",
+      "createdAt": "2026-12-19T12:49:18.664Z",
+      "updatedAt": "2026-12-19T12:49:18.664Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud_1",
+      "actorId": "system",
+      "actorLabel": "Sistema",
+      "action": "Base de dados inicializada com dados fictícios de demonstração.",
+      "targetType": "system",
+      "severity": "info",
+      "details": "6 utilizadores fictícios, 5 publicações, 3 comunidades e 3 conversas criadas.",
+      "ipMasked": "127.0.0.x",
+      "createdAt": "2026-12-17T19:49:18.664Z"
+    }
+  ],
+  "legal": {
+    "privacyPolicy": "Política de Privacidade do Viber Social (Versão de Demonstração — RGPD UE)\n\n1. Responsável pelo tratamento e minimização de dados\nO Viber Social recolhe apenas os dados estritamente necessários para criar e manter a conta (nome de apresentação, nome de utilizador, e-mail ou telefone, palavra-passe cifrada com scrypt e preferências definidas pelo próprio utilizador).\n\n2. Finalidade da recolha\nOs dados destinam-se exclusivamente a autenticar a conta, entregar publicações e mensagens solicitadas pelo utilizador, enviar notificações autorizadas e proteger a segurança da plataforma contra abuso e acesso não autorizado.\n\n3. Privacidade por defeito\nNovas contas iniciam com pré-visualização de mensagens oculta nas notificações, estado online desativado e consentimentos de câmara, microfone, localização e contactos desligados.\n\n4. Segurança das comunicações e ficheiros\nAs palavras-passe nunca são guardadas em texto simples. As sessões usam identificadores aleatórios cujo resumo criptográfico (SHA-256) é guardado no servidor. Os ficheiros enviados são validados por tipo e dimensão máxima. Nota de MVP: a encriptação ponta a ponta de mensagens e as chamadas de vídeo ficam reservadas para uma fase posterior com protocolos auditados.\n\n5. Direitos RGPD do utilizador\nPode consultar, corrigir, exportar em formato JSON e eliminar ou desativar a sua conta diretamente nas Definições > Privacidade e Segurança. Não vendemos dados pessoais a terceiros e não utilizamos categorias sensíveis para recomendações no feed.\n\n6. Retenção de dados\nOs utilizadores podem ajustar o período de retenção desejado nas definições. Registos de segurança não guardam palavras-passe, tokens ou conteúdo privado de mensagens.",
+    "termsOfUse": "Termos de Utilização do Viber Social (Versão de Demonstração)\n\n1. Utilização responsável\nO Viber Social é uma plataforma comunitária destinada a conversas, partilha cultural e colaboração construtiva. Ao utilizar a plataforma, compromete-se a respeitar os restantes membros e a legislação europeia aplicável.\n\n2. Conteúdos proibidos\nSão estritamente proibidos: fraude, ameaças, violência, exploração sexual, proteção comprometida de menores, assédio, spam automatizado e divulgação não autorizada de dados pessoais de terceiros.\n\n3. Moderação e direito de recurso\nQualquer utilizador pode denunciar conteúdos, mensagens, comentários, perfis ou comunidades. As decisões de moderação ficam registadas em histórico de auditoria e admitem pedido de recurso para revisão humana.\n\n4. Propriedade intelectual\nCada utilizador mantém os direitos sobre o conteúdo que publica, concedendo apenas a licença técnica necessária para o apresentar conforme a audiência selecionada.\n\n5. Dados fictícios na demonstração\nEsta versão inicial contém apenas perfis, publicações e mensagens fictícias para demonstração funcional. Não introduza dados pessoais sensíveis num ambiente de demonstração partilhado.",
+    "updatedAt": "2026-12-19T19:49:18.664Z",
+    "updatedBy": "Equipa Viber Social"
+  },
+  "adminConfig": {
+    "claimed": false,
+    "claimedEmail": "admin@vibersocial.example",
+    "globalWordFilters": [
+      "phishing",
+      "esquema-rapido",
+      "transferencia-urgente"
+    ],
+    "spamRateLimitPerMinute": 12,
+    "autoModEnabled": true,
+    "minAccountAgeForLinksHours": 0,
+    "pendingSensitiveApprovals": []
+  }
+}

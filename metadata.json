@@ -1,0 +1,6 @@
+{
+  "name": "NexusSocial",
+  "description": "Plataforma social responsiva com mensagens em tempo real, comunidades e feed transparente, construída com privacidade por defeito e conformidade RGPD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
